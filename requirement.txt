@@ -1,0 +1,8 @@
+langchain
+langchain-community
+pypdf
+rank-bm25
+transformers
+sentence-transformers
+torch
+streamlit
